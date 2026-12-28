@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Streak30 -5kg</string>
+    <string name="channel_reminder_name">Nhắc nhở check-in hằng ngày</string>
+    <string name="channel_reminder_desc">Thông báo nhắc hoàn thành nhiệm vụ và giữ chuỗi 30 ngày giảm cân</string>
+</resources>
